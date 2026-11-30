@@ -13,6 +13,12 @@ I use AI coding agents to accelerate implementation, while keeping requirements,
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://q-stat.ru/">Q-Stat</a></h3>
+      <p><strong>Open Data Analytics · BI · Python · Data Quality</strong></p>
+      <p>Independent analytics project since 2018. Modernized historical Power BI research in 2026 and published nine interactive bilingual HTML reports. Case studies include 1.65 million road accident records, 18,915 Street View panoramas, and 4,655 election precinct protocols. Focused on reproducible calculations, data quality checks, and documented methodology.</p>
+      <p><a href="https://q-stat.ru/">Live website</a> · <a href="https://q-stat.ru/reports/">Research reports</a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/ostu/cs2-tournament-analytics">
         <img src="https://raw.githubusercontent.com/ostu/cs2-tournament-analytics/main/docs/images/dashboard-overview.png" alt="CS2 Tournament Analytics dashboard" width="100%" />
       </a>
@@ -21,6 +27,8 @@ I use AI coding agents to accelerate implementation, while keeping requirements,
       <p>Designed a custom tournament rating methodology and evolved my original spreadsheets, Colab notebooks, and Power BI reports into a reproducible Python pipeline. Includes canonical fact/dimension models, metric reconciliation, automated data checks, and a pseudonymized public dashboard.</p>
       <p><a href="https://github.com/ostu/cs2-tournament-analytics">Code &amp; documentation</a> · <a href="https://q-stat.ru/reports/cs2-tournament/">Live dashboard</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/dance-card-showcase">
         <img src="https://raw.githubusercontent.com/ostu/dance-card-showcase/main/assets/cover.png" alt="Dance Card mobile application and statistics" width="100%" />
@@ -30,8 +38,6 @@ I use AI coding agents to accelerate implementation, while keeping requirements,
       <p>Transformed an earlier Google Sheets and Power BI project into a mobile-first companion for historical balls: programmes, dance references, personal dance cards, and statistics. Focused on data integrity, automated updates, and practical offline access.</p>
       <p><a href="https://github.com/ostu/dance-card-showcase">Case study</a> · <a href="https://dance-card.ru/">Live app</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/toureast2-showcase">
         <img src="https://raw.githubusercontent.com/ostu/toureast2-showcase/main/assets/cover.png" alt="Touristu travel guide mobile screens" width="100%" />
@@ -41,6 +47,8 @@ I use AI coding agents to accelerate implementation, while keeping requirements,
       <p>Co-created a multilingual travel guide with curated places, routes, audio stories, and 360° panoramas. Built by a two-person team with AI coding agents at a hackathon; awarded first place in the Farpost employee-team category and continued as a live product.</p>
       <p><a href="https://github.com/ostu/toureast2-showcase">Case study</a> · <a href="https://toureast2.ru/">Live app</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/wizard-tower-showcase">
         <img src="https://raw.githubusercontent.com/ostu/wizard-tower-showcase/main/assets/cover.png" alt="Wizard Tower collectible card game screens" width="100%" />
@@ -50,8 +58,6 @@ I use AI coding agents to accelerate implementation, while keeping requirements,
       <p>A turn-based card strategy built around a deterministic rules engine shared by the client, bots, and simulators. Used controlled simulations to test card balance, game economy, and rating systems. Currently in closed alpha with external testers; no public demo yet.</p>
       <p><a href="https://github.com/ostu/wizard-tower-showcase">Architecture &amp; economy case study</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/my-garden">
         <img src="https://raw.githubusercontent.com/ostu/my-garden/master/docs/screenshots/Screenshot_game_run.png" alt="My Garden Android game — Fun Run" width="100%" />
@@ -61,7 +67,6 @@ I use AI coding agents to accelerate implementation, while keeping requirements,
       <p>Independently developed and published a native Android game for children with three garden-themed mini-games. Built with Jetpack Compose and OpenAI Codex, with developer-created AI-generated visual assets. Released on RuStore in June 2026.</p>
       <p><a href="https://github.com/ostu/my-garden">Source code &amp; documentation</a> · <a href="https://www.rustore.ru/catalog/app/com.example.mygarden">RuStore</a></p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
