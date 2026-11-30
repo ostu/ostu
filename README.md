@@ -13,10 +13,13 @@ I use AI coding agents to accelerate implementation, while keeping requirements,
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://q-stat.ru/">Q-Stat</a></h3>
+      <a href="https://github.com/ostu/q-stat">
+        <img src="https://raw.githubusercontent.com/ostu/q-stat/main/_docs/screenshots/site/home-desktop-dark.png" alt="Q-Stat analytics website" width="100%" />
+      </a>
+      <h3><a href="https://github.com/ostu/q-stat">Q-Stat</a></h3>
       <p><strong>Open Data Analytics · BI · Python · Data Quality</strong></p>
       <p>Independent analytics project since 2018. Modernized historical Power BI research in 2026 and published nine interactive bilingual HTML reports. Case studies include 1.65 million road accident records, 18,915 Street View panoramas, and 4,655 election precinct protocols. Focused on reproducible calculations, data quality checks, and documented methodology.</p>
-      <p><a href="https://q-stat.ru/">Live website</a> · <a href="https://q-stat.ru/reports/">Research reports</a></p>
+      <p><a href="https://github.com/ostu/q-stat">Code &amp; documentation</a> · <a href="https://q-stat.ru/">Live website</a> · <a href="https://q-stat.ru/reports/">Research reports</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/cs2-tournament-analytics">
@@ -80,4 +83,4 @@ I use AI coding agents to accelerate implementation, while keeping requirements,
 
 I like projects where **the numbers can be explained, the logic can be tested, and the result is useful to someone**. That means documenting assumptions, comparing new calculations against previous ones, keeping sensitive data out of public artifacts, and stating the limits of what has actually been measured.
 
-The repositories linked above contain either **public code** (CS2 Tournament Analytics, My Garden) or **technical case studies with real screenshots** (Dance Card, Туристу, Wizard Tower). Private source repositories are intentionally not exposed.
+The repositories linked above contain either **public code** (Q-Stat, CS2 Tournament Analytics, My Garden) or **technical case studies with real screenshots** (Dance Card, Туристу, Wizard Tower). Private source repositories are intentionally not exposed.
