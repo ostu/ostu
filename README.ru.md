@@ -13,6 +13,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://q-stat.ru/">Q-Stat</a></h3>
+      <p><strong>Аналитика открытых данных · BI · Python · Качество данных</strong></p>
+      <p>Независимый аналитический проект с 2018 года. В 2026 году модернизировал исторические исследования Power BI и опубликовал девять интерактивных двуязычных HTML-отчётов. В числе кейсов — анализ 1,65 млн карточек ДТП, 18 915 панорам Street View и 4 655 избирательных протоколов. Акцент на воспроизводимости расчётов, проверке качества данных и документировании методологии.</p>
+      <p><a href="https://q-stat.ru/">Сайт проекта</a> · <a href="https://q-stat.ru/reports/">Все исследования</a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/ostu/cs2-tournament-analytics">
         <img src="https://raw.githubusercontent.com/ostu/cs2-tournament-analytics/main/docs/images/dashboard-overview.png" alt="CS2 Tournament Analytics dashboard" width="100%" />
       </a>
@@ -21,6 +27,8 @@
       <p>Разработал собственную методику турнирного рейтинга и преобразовал исходные таблицы, ноутбуки Colab и отчёты Power BI в воспроизводимый пайплайн на Python. Включает канонические модели фактов и измерений, сверку метрик, автоматические проверки данных и публичный дашборд с псевдонимизированными данными.</p>
       <p><a href="https://github.com/ostu/cs2-tournament-analytics">Код и документация</a> · <a href="https://q-stat.ru/reports/cs2-tournament/">Дашборд</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/dance-card-showcase">
         <img src="https://raw.githubusercontent.com/ostu/dance-card-showcase/main/assets/cover.png" alt="Dance Card mobile application and statistics" width="100%" />
@@ -30,8 +38,6 @@
       <p>Преобразовал проект на Google Sheets и Power BI в мобильное приложение-помощник для исторических балов: программы, справочник танцев, персональные танцевальные карточки и статистика. Основной акцент — целостность данных, автоматическое обновление и удобный офлайн-доступ.</p>
       <p><a href="https://github.com/ostu/dance-card-showcase">Описание проекта</a> · <a href="https://dance-card.ru/">Приложение</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/toureast2-showcase">
         <img src="https://raw.githubusercontent.com/ostu/toureast2-showcase/main/assets/cover.png" alt="Touristu travel guide mobile screens" width="100%" />
@@ -41,6 +47,8 @@
       <p>Совместно разработал многоязычный туристический гид с подборками мест, маршрутами, аудиорассказами и панорамами 360°. Проект создан командой из двух человек с помощью ИИ-агентов на хакатоне, занял первое место в категории команд сотрудников Farpost и продолжил развитие как действующий продукт.</p>
       <p><a href="https://github.com/ostu/toureast2-showcase">Описание проекта</a> · <a href="https://toureast2.ru/">Приложение</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/wizard-tower-showcase">
         <img src="https://raw.githubusercontent.com/ostu/wizard-tower-showcase/main/assets/cover.png" alt="Wizard Tower collectible card game screens" width="100%" />
@@ -50,8 +58,6 @@
       <p>Пошаговая карточная стратегия с детерминированным движком правил, общим для клиента, ботов и симуляторов. Контролируемые симуляции используются для проверки баланса карт, игровой экономики и рейтинговых систем. Сейчас проект находится на стадии закрытого альфа-тестирования с внешними тестировщиками; публичной демоверсии пока нет.</p>
       <p><a href="https://github.com/ostu/wizard-tower-showcase">Кейс по архитектуре и экономике</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ostu/my-garden">
         <img src="https://raw.githubusercontent.com/ostu/my-garden/master/docs/screenshots/Screenshot_game_run.png" alt="My Garden Android game — Fun Run" width="100%" />
@@ -61,7 +67,6 @@
       <p>Самостоятельно разработал и опубликовал нативную Android-игру для детей с тремя мини-играми на тему сада. Использовал Jetpack Compose и OpenAI Codex, самостоятельно создал графику с помощью генеративного ИИ. Выпущена в RuStore в июне 2026 года.</p>
       <p><a href="https://github.com/ostu/my-garden">Исходный код и документация</a> · <a href="https://www.rustore.ru/catalog/app/com.example.mygarden">RuStore</a></p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
